@@ -1,0 +1,8 @@
+LAN: ready | sumber DMX: Art-Net
+Static IP: 192.168.88.160
+Mask     : 255.255.255.0
+Gateway  : 192.168.88.88
+Link: DOWN | UDP: 6454 | Net 0 Sub-Net 0 Universe 0 (Port-Address 0)
+Ignored/invalid: 0 | loss blackout per output: 3000 ms
+DMX1 Port-Address 0 accepted: 0
+DMX2 Port-Address 1 accepted: 0

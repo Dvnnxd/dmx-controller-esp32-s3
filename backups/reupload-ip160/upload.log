@@ -1,0 +1,81 @@
+esptool.py v4.11.0
+Serial port /dev/cu.usbmodem111401
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 84:c7:bb:57:10:ac
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 921600
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x0018afff...
+Compressed 1550816 bytes to 979555...
+Writing at 0x00010000... (1 %)
+Writing at 0x00019884... (3 %)
+Writing at 0x00020d89... (5 %)
+Writing at 0x00024fc5... (6 %)
+Writing at 0x00028fdd... (8 %)
+Writing at 0x0002d050... (10 %)
+Writing at 0x00031078... (11 %)
+Writing at 0x000350bc... (13 %)
+Writing at 0x000395be... (15 %)
+Writing at 0x0003d5e9... (16 %)
+Writing at 0x000415e4... (18 %)
+Writing at 0x000455df... (20 %)
+Writing at 0x000495da... (21 %)
+Writing at 0x0004d5d5... (23 %)
+Writing at 0x00051595... (25 %)
+Writing at 0x00059f33... (26 %)
+Writing at 0x0006a492... (28 %)
+Writing at 0x0007771a... (30 %)
+Writing at 0x00084e2e... (31 %)
+Writing at 0x00091575... (33 %)
+Writing at 0x0009ba30... (35 %)
+Writing at 0x000a6e55... (36 %)
+Writing at 0x000b4e28... (38 %)
+Writing at 0x000baa63... (40 %)
+Writing at 0x000c048b... (41 %)
+Writing at 0x000c583d... (43 %)
+Writing at 0x000cbd98... (45 %)
+Writing at 0x000d20fa... (46 %)
+Writing at 0x000d7ae9... (48 %)
+Writing at 0x000dd3f7... (50 %)
+Writing at 0x000e2cfc... (51 %)
+Writing at 0x000e8f35... (53 %)
+Writing at 0x000ee514... (55 %)
+Writing at 0x000f3f54... (56 %)
+Writing at 0x000f8f97... (58 %)
+Writing at 0x000fe093... (60 %)
+Writing at 0x00102ebb... (61 %)
+Writing at 0x00107e14... (63 %)
+Writing at 0x0010cd97... (65 %)
+Writing at 0x00111b1b... (66 %)
+Writing at 0x00116e0f... (68 %)
+Writing at 0x0011bc80... (70 %)
+Writing at 0x00120c38... (71 %)
+Writing at 0x0012659e... (73 %)
+Writing at 0x0012bb7a... (75 %)
+Writing at 0x0013097d... (76 %)
+Writing at 0x00135afb... (78 %)
+Writing at 0x0013aaa7... (80 %)
+Writing at 0x0013fe3e... (81 %)
+Writing at 0x00145321... (83 %)
+Writing at 0x0014ad80... (85 %)
+Writing at 0x001503f0... (86 %)
+Writing at 0x00155dc4... (88 %)
+Writing at 0x0015bd6c... (90 %)
+Writing at 0x00163d44... (91 %)
+Writing at 0x0016c502... (93 %)
+Writing at 0x00171aa0... (95 %)
+Writing at 0x0017adf0... (96 %)
+Writing at 0x00180650... (98 %)
+Writing at 0x00185e68... (100 %)
+Wrote 1550816 bytes (979555 compressed) at 0x00010000 in 10.4 seconds (effective 1192.1 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Staying in bootloader.

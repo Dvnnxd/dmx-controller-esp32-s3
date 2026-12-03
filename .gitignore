@@ -1,0 +1,6 @@
+# paket PlatformIO - unduh ulang otomatis
+.platformio/
+.pio/
+.venv/
+__pycache__/
+.DS_Store

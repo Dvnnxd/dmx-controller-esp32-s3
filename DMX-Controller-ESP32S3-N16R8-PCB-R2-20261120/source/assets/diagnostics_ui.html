@@ -1,0 +1,31 @@
+<section class="route-page" data-page="diagnostics" hidden id="page-diagnostics" data-description="Monitoring kestabilan 2–48 jam. Diagnostics hanya mengamati dan melaporkan.">
+<style>#diagResult.good{color:#36e3d1;background:#103b3b;border-color:#237b71}#diagResult.warn{color:#ffd285;background:#413623;border-color:#94703d}#diagResult.bad{color:#ffa5ac;background:#492632;border-color:#b75366}#page-diagnostics td{overflow-wrap:anywhere}#page-diagnostics select{max-width:130px}#page-diagnostics progress{height:10px;border-radius:5px}</style>
+<article class="card"><div class="card-top"><div><div class="step">Diagnostics / Burn-In</div><h2 id="diagRun">Belum ada session</h2></div><span class="tag neutral" id="diagResult">Menunggu data</span></div>
+<p class="note" id="diagNotice" role="status">Memuat diagnostics…</p>
+<div class="summary"><span>Elapsed<strong class="mono" id="diagElapsed">00:00:00</strong></span><span>Target<strong class="mono" id="diagTarget">24:00:00</strong></span><span>Progress<strong id="diagPercent">0%</strong></span></div>
+<progress id="diagProgress" max="100" value="0" style="width:100%;accent-color:#36e3d1" aria-label="Burn-in progress"></progress>
+<div class="actions"><label for="diagHours">Duration</label><select id="diagHours"><option value="2">2h</option><option value="8">8h</option><option selected value="24">24h</option><option value="48">48h</option><option value="custom">Custom</option></select><input id="diagCustom" hidden type="number" min="1" max="168" value="24" aria-label="Custom duration in hours" style="max-width:110px"><button class="btn primary" id="diagStart" disabled>START BURN-IN</button><button class="btn" id="diagStop" disabled>STOP</button><button class="btn" id="diagReset" disabled>RESET COUNTERS</button><button class="btn" id="diagExport" disabled>EXPORT REPORT</button></div>
+<p class="tiny muted spaced">PASS berarti tidak ada critical event yang teramati. Session yang dihentikan manual belum menyelesaikan target. Reboot saat burn-in ditandai FAIL; log RAM sebelum reboot tidak dipulihkan.</p></article>
+<div class="grid spaced">
+<article class="card"><h2>Memory / System</h2><div id="diagMemory"></div></article>
+<article class="card"><h2>Network</h2><div id="diagNetwork"></div></article>
+<article class="card"><h2>DMX Outputs</h2><div id="diagDmx"></div><p class="tiny muted spaced">Frames dihitung saat driver menerima pengiriman; tidak mengukur sinyal fisik.</p></article>
+<article class="card"><h2>Art-Net</h2><div id="diagArtnet"></div><p class="tiny muted spaced">Drop = ArtDmx ditolak receiver. Paket yang hilang sebelum mencapai controller tidak dapat dihitung.</p></article>
+<article class="card"><h2>Storage / Scene Engine</h2><div id="diagStorage"></div></article>
+<article class="card"><h2>Master / Slave</h2><div id="diagNodes"></div></article>
+</div>
+<article class="card spaced"><h2>Memory History</h2><p class="tiny muted">Maksimal 60 snapshot. Default interval 60 detik; timestamp adalah uptime controller.</p><div class="preview-wrap"><table><thead><tr><th>Time</th><th>Free Heap</th><th>Minimum Heap</th><th>Largest Block</th></tr></thead><tbody id="diagHistory"></tbody></table></div></article>
+<article class="card spaced"><h2>Event Log</h2><p class="tiny muted">50 event terakhir di RAM. Warning/error counter tetap menghitung event yang sudah keluar dari ring buffer.</p><div class="preview-wrap"><table><thead><tr><th>Time</th><th>Level</th><th>Module</th><th>Message</th></tr></thead><tbody id="diagEvents"></tbody></table></div></article>
+<article class="card spaced"><h2>Counters</h2><div id="diagCounters"></div></article>
+<details class="card spaced"><summary>Diagnostic thresholds</summary><p class="tiny muted spaced">Pengaturan hanya berlaku sampai restart. Hentikan burn-in sebelum mengubah threshold.</p><form id="diagRules"><div class="fields spaced">
+<div class="field"><label for="diagHeapWarning">Heap warning (KB)</label><input id="diagHeapWarning" type="number" min="10" max="488" step="1" value="80" required></div>
+<div class="field"><label for="diagHeapCritical">Heap critical (KB)</label><input id="diagHeapCritical" type="number" min="1" max="487" step="1" value="50" required></div>
+<div class="field"><label for="diagBlockWarning">Largest block warning (KB)</label><input id="diagBlockWarning" type="number" min="1" max="488" step="1" value="24" required></div>
+<div class="field"><label for="diagMemoryDrop">Memory drop (%)</label><input id="diagMemoryDrop" type="number" min="5" max="90" value="20" required></div>
+<div class="field"><label for="diagDmxTimeout">DMX timeout (ms)</label><input id="diagDmxTimeout" type="number" min="500" max="60000" value="500" required></div>
+<div class="field"><label for="diagSceneTimeout">Scene timeout (ms)</label><input id="diagSceneTimeout" type="number" min="500" max="60000" value="1000" required></div>
+<div class="field"><label for="diagNetworkTimeout">LAN recovery timeout (seconds)</label><input id="diagNetworkTimeout" type="number" min="5" max="600" value="30" required></div>
+<div class="field"><label for="diagSdThreshold">SD error threshold</label><input id="diagSdThreshold" type="number" min="1" max="100" value="3" required></div>
+<div class="field"><label for="diagSampleInterval">Memory sample interval (seconds)</label><input id="diagSampleInterval" type="number" min="10" max="3600" value="60" required></div>
+</div><div class="actions"><button class="btn" id="diagSaveRules" disabled>Apply thresholds</button></div></form></details>
+</section>

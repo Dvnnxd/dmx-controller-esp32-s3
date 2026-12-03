@@ -1,0 +1,51 @@
+esptool.py v4.11.0
+Serial port /dev/cu.usbmodem11201
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+USB mode: USB-Serial/JTAG
+MAC: 84:c7:bb:57:10:ac
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 921600
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x000c4fff...
+Compressed 741312 bytes to 482423...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001ba47... (6 %)
+Writing at 0x00026465... (10 %)
+Writing at 0x00032cbc... (13 %)
+Writing at 0x00037f1e... (16 %)
+Writing at 0x0003dba1... (20 %)
+Writing at 0x00043227... (23 %)
+Writing at 0x000488d1... (26 %)
+Writing at 0x0004d9cc... (30 %)
+Writing at 0x0005281c... (33 %)
+Writing at 0x000576c6... (36 %)
+Writing at 0x0005c667... (40 %)
+Writing at 0x000614f4... (43 %)
+Writing at 0x0006690f... (46 %)
+Writing at 0x0006b862... (50 %)
+Writing at 0x000713a9... (53 %)
+Writing at 0x00076817... (56 %)
+Writing at 0x0007b69c... (60 %)
+Writing at 0x00080728... (63 %)
+Writing at 0x000857de... (66 %)
+Writing at 0x0008aac1... (70 %)
+Writing at 0x00090037... (73 %)
+Writing at 0x00095d52... (76 %)
+Writing at 0x0009b0a8... (80 %)
+Writing at 0x000a1460... (83 %)
+Writing at 0x000aa808... (86 %)
+Writing at 0x000b0e03... (90 %)
+Writing at 0x000b6fdc... (93 %)
+Writing at 0x000bcb03... (96 %)
+Writing at 0x000c25ef... (100 %)
+Wrote 741312 bytes (482423 compressed) at 0x00010000 in 5.0 seconds (effective 1188.5 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

@@ -1,0 +1,29 @@
+
+Commands:
+1 = RGBW Test
+2 = DMX Channel Scanner
+3 = Manual Channel Test
+4 = Segment Test
+5 = All Channels ON
+0 = All OFF
+h = Help
+s = Stop test / OFF
+ch <1-512> <0-255> = Set channel (manual)
+clear = All OFF
+show = List active channels
+net = Art-Net control
+ip = LAN status / IP / counters
+Tes lokal mengendalikan kedua output; Art-Net memakai universe terpisah.
+addr status|fixtures [n]|segments [n]|channels [n]|start [n]
+addr output [1|2]|preview|save|verify
+Perubahan konfigurasi addr otomatis disimpan; addr save menyimpan defaults/current plan.
+Address write disabled in this build.
+Kirim perintah dengan Enter / Newline atau CRLF.
+LAN: ready | sumber DMX: Art-Net
+Static IP: 192.168.88.162
+Mask     : 255.255.255.0
+Gateway  : 192.168.88.88
+Link: DOWN | UDP: 6454 | Net 0 Sub-Net 0 Universe 0 (Port-Address 0)
+Ignored/invalid: 0 | loss blackout per output: 3000 ms
+DMX1 Port-Address 0 accepted: 0
+DMX2 Port-Address 1 accepted: 0

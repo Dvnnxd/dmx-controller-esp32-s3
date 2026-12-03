@@ -1,0 +1,347 @@
+{
+  "format": "terapixel/dmx-portable-firmware-v1",
+  "preparedDate": "2026-11-20",
+  "target": "DMX PCB R2 ESP32-S3 N16R8",
+  "chip": "esp32s3",
+  "environment": "esp32s3_n16r8",
+  "flashBytes": 16777216,
+  "addresses": {
+    "bootloader.bin": "0x0",
+    "partitions.bin": "0x8000",
+    "firmware.bin": "0x10000"
+  },
+  "firmware": {
+    "bootloader.bin": {
+      "bytes": 15104,
+      "sha256": "2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363"
+    },
+    "firmware.bin": {
+      "bytes": 1550816,
+      "sha256": "ba78f87c199ec53867ca0e95fdbd8176c23b80f6ebbbab2de5d80775fe0762b8"
+    },
+    "partitions.bin": {
+      "bytes": 3072,
+      "sha256": "f5cc660aea457af2123aaedcdf61a4b5f6fa62a93a7574295c5aa0f40067a57c"
+    }
+  },
+  "sourceFiles": {
+    "address_driver.h": {
+      "bytes": 2400,
+      "sha256": "16e408c1c9c6400962b3b95af87de8f129a95d151085a8a5f3b190dac1c17679"
+    },
+    "address_line_controller.h": {
+      "bytes": 1489,
+      "sha256": "398eae356f0002396f1eb485241ef42844dd7767bc1a5932866941cf0dbff32b"
+    },
+    "address_runtime.h": {
+      "bytes": 2600,
+      "sha256": "11f280884b4c641db9b5c1b17ba3ebb65ae3e659a3d5bf939a168c844856b4f9"
+    },
+    "artnet_protocol.cpp": {
+      "bytes": 2525,
+      "sha256": "5f5b9654e1ff82fe39f77f781d4a40e0331882f2f511619cdd8abf97d8fb7cf3"
+    },
+    "artnet_protocol.h": {
+      "bytes": 864,
+      "sha256": "5fe78ed1c4f69062c5f94fb6374f1abd1ade4249dd7c770542c9812b51b2cb40"
+    },
+    "assets/custom_channels_ui.js": {
+      "bytes": 5015,
+      "sha256": "505fb8ea5dad7fa0e652a019e81734b032e4528f1df4713900593e6bf8252548"
+    },
+    "assets/diagnostics_ui.html": {
+      "bytes": 5538,
+      "sha256": "37545cb430ef09203f4f90fdc05ba32b127dd2caf413599a518c2433baa53bb7"
+    },
+    "assets/diagnostics_ui.js": {
+      "bytes": 9357,
+      "sha256": "ad260c30613e4ab70429f76757c90ede9e41006f06701fd14478b68bf2b9bb3e"
+    },
+    "boards/esp32s3_pcb_n16r8.json": {
+      "bytes": 1083,
+      "sha256": "5466f69dd341e565a8da3f792cbc59f30c3f7b8d9c8f3ccc272a57079a5bfdba"
+    },
+    "CUSTOM_DMX_CHANNELS.md": {
+      "bytes": 4871,
+      "sha256": "6ac5b8d4a74adaa162f5bb5808756cbbc446a655743412aeb03bd8835b2301db"
+    },
+    "diagnostics_api.cpp": {
+      "bytes": 3311,
+      "sha256": "0f7cd3f629383f70aaf5ec483999ce1f9924780f6d95d74d4acdb62d1597ba96"
+    },
+    "DIAGNOSTICS_BURNIN.md": {
+      "bytes": 17058,
+      "sha256": "a48f529da49c22cdfa2295a3ee0924bcf05789e50dd5469222045bf23f7dcaf6"
+    },
+    "diagnostics_core.cpp": {
+      "bytes": 13285,
+      "sha256": "c4ef2df0c74df519a5134f5f398ab6df785a238475933bc5591a01a9ef1e83bf"
+    },
+    "diagnostics_core.h": {
+      "bytes": 4858,
+      "sha256": "930857a6c423944807772dc54721bdf5c8fc944b484e635e46587e44ce794c6a"
+    },
+    "diagnostics_runtime.cpp": {
+      "bytes": 8882,
+      "sha256": "f32d37c9ba33db95a7ecd363fb279c42ad968194227cb1f3331bbc9db8f50aac"
+    },
+    "diagnostics_runtime.h": {
+      "bytes": 1018,
+      "sha256": "eb9e5f399c42a1daf7208f182a20bf727807591b15caf167e00384bc048c9022"
+    },
+    "dmx_controller.cpp": {
+      "bytes": 3369,
+      "sha256": "fd1f86c719de15ba7bd0bca6ec59afb7669df5d5f76ef6eb01fbbb76f654ad7c"
+    },
+    "dmx_controller.h": {
+      "bytes": 1151,
+      "sha256": "14c880e422f209f13240cadcd522091192d196798864b51a736da84ddc8fc960"
+    },
+    "DMX_Web_MicroSD.ino": {
+      "bytes": 7072,
+      "sha256": "44a9a3ca24ee16cd5dfc113fa036857ffafc85a9ad29b1eb0a63d4dfd92e002c"
+    },
+    "ESP32S3_PCB_R2.md": {
+      "bytes": 5000,
+      "sha256": "09be610d5d804e21e02986f8ee9ab5422138806d9a8ef327e16c601c5a87cc0e"
+    },
+    "lan_config.h": {
+      "bytes": 663,
+      "sha256": "4e7b07470219fafe08247fb242418bb0785174a08ac59bfcd4a9270f99e0dc0d"
+    },
+    "lan_controller.cpp": {
+      "bytes": 10966,
+      "sha256": "3aa169f46b4dea5035d016190ab47e5d17e49a3e05ec244e71ac39cb3402d0ae"
+    },
+    "lan_controller.h": {
+      "bytes": 2785,
+      "sha256": "00df6b98fd2499b1712423621730b38485c69ee77b800acc71088644836cfdef"
+    },
+    "lan_settings.cpp": {
+      "bytes": 4837,
+      "sha256": "2cd9787d167a2ee0902fa10a69521e6c3b62df960f8785e84b4dada7cf9d29c9"
+    },
+    "lan_settings.h": {
+      "bytes": 816,
+      "sha256": "217c7d72bb3239580bccebd5ea5c98b9197f6fd7672e8aeee8ff6b37ff3a0c50"
+    },
+    "node_api.cpp": {
+      "bytes": 8426,
+      "sha256": "3c21191a2cebe6a49c83c1a010715a865cbb24393ec2cb6a2280529cdb585b88"
+    },
+    "node_manager.cpp": {
+      "bytes": 15776,
+      "sha256": "658a43f78791ec36bbf51a016ef595b09fa1ca8b824f0d5ade0ac7d0dd3e8472"
+    },
+    "node_manager.h": {
+      "bytes": 4593,
+      "sha256": "4e2123e5b4d5c5bca2b3884c8bcc4e8aa75e3318eb2f42fe6d182a5b5ad60847"
+    },
+    "node_network.cpp": {
+      "bytes": 4235,
+      "sha256": "37de5ba610b5d2269808d015a4546538f7d31c4771aed8535b1478a6b0069a12"
+    },
+    "node_network.h": {
+      "bytes": 1234,
+      "sha256": "25ccad587315768f6647ea31b9d02e14bfd063933d439da595d52535eb76d6cc"
+    },
+    "node_protocol.cpp": {
+      "bytes": 3204,
+      "sha256": "1afa4e87aa06332836ceb1cd0ddaeaf2d2efe2ccaec9692655cf4bf9ae40d63c"
+    },
+    "node_protocol.h": {
+      "bytes": 2822,
+      "sha256": "bbe4fb90b39d9c9dd4bbb332ee6695b95f4b156889c627ffb45221ae0f1d65ef"
+    },
+    "node_store.cpp": {
+      "bytes": 1018,
+      "sha256": "fed67b687302367fd2420cd9edf0d775c23335fbb80aec085635eb9a31aee8fc"
+    },
+    "partitions.csv": {
+      "bytes": 202,
+      "sha256": "516888ff5a2d4f51c5d6794f19fc55ef7fc0971142e0c79b5de9e6d1901a5dc3"
+    },
+    "pcb_pinout.h": {
+      "bytes": 914,
+      "sha256": "f29f62dd419600699615b63db774a3200c80d56a110f352dd1681c2ecd15de79"
+    },
+    "platformio.ini": {
+      "bytes": 761,
+      "sha256": "cea113ec184e337294a1b23a2ccaedc219fee678fa29a2b6038ba57a93d6713e"
+    },
+    "scene_api.cpp": {
+      "bytes": 9809,
+      "sha256": "e89095ca9ccdd8f9398cacba30dac4000375e7ca9a4e77d3b9c2dceeb1a22a7a"
+    },
+    "scene_engine.cpp": {
+      "bytes": 17167,
+      "sha256": "a0292ca48c2b8de76554e616f9c7487307ffbe9bbe2b6c5fe3e9ed4502b7e5cd"
+    },
+    "scene_engine.h": {
+      "bytes": 5369,
+      "sha256": "f5536b64c30c6e439ab6248d3f6242f044b140c7b9466ba82397b53843bc47d3"
+    },
+    "scene_model.cpp": {
+      "bytes": 15855,
+      "sha256": "5304a8a70eb0604a0ad23f69db23701800e29e7ed9eafd8423201c89b76c5626"
+    },
+    "scene_model.h": {
+      "bytes": 4508,
+      "sha256": "834f6adc2a51eda4fa1d0c645d1840c6f4793d736d50cb9088db98b8557e6bfe"
+    },
+    "scene_record_io.h": {
+      "bytes": 6543,
+      "sha256": "acc44b80200f2ff063cb84cdfee9506e110574303ff72f56b8e54f4b864c5efc"
+    },
+    "scene_store.cpp": {
+      "bytes": 5752,
+      "sha256": "68b042b02aed8d6ae2b2d9cfa6e3da482d11b50dc54de10f4a931d015813e92e"
+    },
+    "scene_store.h": {
+      "bytes": 2361,
+      "sha256": "1a5dca769c897964ae5e74b4eaf80f822768462da6811e45689b664d2ed8b64a"
+    },
+    "scripts/embed_custom_channels_ui.py": {
+      "bytes": 543,
+      "sha256": "75fc7f80d2d582bd2ae271369084ef8f3c63879fb8f6fa542cd48a3c5ae16e3b"
+    },
+    "scripts/embed_diagnostics_ui.py": {
+      "bytes": 1199,
+      "sha256": "58a9d2dfd1e0aa833ed8769d2d9f6fe34f7c472adde34c9b0f4ec6f5e0974dee"
+    },
+    "scripts/patch_esp_dmx_uart2.py": {
+      "bytes": 1102,
+      "sha256": "c2c92049e7f8fa81acc0e5d432c5c5838801d3ab3bb4421fc3a13acc7e4a9c9a"
+    },
+    "scripts/run_diagnostics_tests.py": {
+      "bytes": 2882,
+      "sha256": "aed9d096e2bfe62729940823419ee46ac618595bc44f51ea39193a78ce518d53"
+    },
+    "sd_scene_store.cpp": {
+      "bytes": 8499,
+      "sha256": "f1ba352ac0912e3f6de8f611b23fb411ed3fb70c0cf71c2496188a3097a2a738"
+    },
+    "sd_scene_store.h": {
+      "bytes": 1660,
+      "sha256": "157697a5d1dcba61aaefe07476a469220b2e04ad60724d9bd37c1d0fd00b5b26"
+    },
+    "shared_spi_pins.h": {
+      "bytes": 808,
+      "sha256": "f49041fb27c3fd92a635f6f7a57d3e863c7062a36e7f77f7bbd36df51a543522"
+    },
+    "sm18522ph_addressing.cpp": {
+      "bytes": 22058,
+      "sha256": "f046207edefff4fdfa8d712a0e4deeb7ae8ff8200ecb361c82141253cb30ffde"
+    },
+    "sm18522ph_addressing.h": {
+      "bytes": 3439,
+      "sha256": "d49c8a16e7724fd536bd037e7a06b57630c44cbc968f3db6e95c013ba11f12a3"
+    },
+    "sm18522ph_config.h": {
+      "bytes": 2989,
+      "sha256": "edb51a53e9a343aa3038b31227d68ab57ffd3a89c5e6c4dd7fa135ae77981f68"
+    },
+    "sm18522ph_protocol.h": {
+      "bytes": 3178,
+      "sha256": "fdcd9937553ab7a13af2e12d2fb252ecfc75417ac8416ce82e58cf186215f2b0"
+    },
+    "sm18522ph_settings.cpp": {
+      "bytes": 3881,
+      "sha256": "9c123add7e7e0addce9ca79b66f717b21830d7b5ce63ab4fb339352fec7ed2f3"
+    },
+    "sm18522ph_settings.h": {
+      "bytes": 559,
+      "sha256": "dacd47df184a8d65375a623830880b47ef3c68635fb9d1de7d6042fb3c9fe424"
+    },
+    "sm18522ph_trial_transport.cpp": {
+      "bytes": 10111,
+      "sha256": "a7c37bc2cb21ea3c0d7c4e38ec2c83fec7ecdf7dd13c14131fc7216500a04c21"
+    },
+    "sm18522ph_trial_transport.h": {
+      "bytes": 2020,
+      "sha256": "f00025215b032e07e5826a72aa70ae95f4af8c69d452ea7c2a4220a1cfc9ca44"
+    },
+    "sm18522ph_trial_waveform.h": {
+      "bytes": 2368,
+      "sha256": "e042416d57298f47fce4052cc673d5ed4afc2ab744ae0c297a6d25d230a9b12e"
+    },
+    "test_modes.cpp": {
+      "bytes": 16203,
+      "sha256": "af14f343eac1db9193bd374deafcafd8f52479088e9e3f4370baa228b8f0b543"
+    },
+    "test_modes.h": {
+      "bytes": 2954,
+      "sha256": "58b9351e66ab973b945b17b76667a0a7d6bb884e9135d52e9f560eef5fa2cb86"
+    },
+    "universal_api.cpp": {
+      "bytes": 19959,
+      "sha256": "11a65fa229f9e9af912bce4fe66e80a81b76fd5a4bb37c0c0fea46c09638974b"
+    },
+    "universal_json.cpp": {
+      "bytes": 6851,
+      "sha256": "3e21cccb8a150eadf85f9baea571ffe7a350de9173e0b929123086c04955cc18"
+    },
+    "universal_model.cpp": {
+      "bytes": 19460,
+      "sha256": "f2fa722423bdd78dec52256e8bd19d42c953260ba60b8477463c37ff46729d8a"
+    },
+    "universal_model.h": {
+      "bytes": 4616,
+      "sha256": "18ed393fb9b1f42c86f51fff71dd2d1027189eff9419f491c454b131db02a46c"
+    },
+    "universal_store.cpp": {
+      "bytes": 8812,
+      "sha256": "5f1d074e6821442c7b371b2a09b41a719db16da865bc3bef41b6de1b25d94a10"
+    },
+    "universal_store.h": {
+      "bytes": 889,
+      "sha256": "4bc7925d4160c3e44df40cea5f22b8b5beebd7bdf6ce1a83ea865310e0181be0"
+    },
+    "web_access.h": {
+      "bytes": 1773,
+      "sha256": "ae192845f88a90270d593963ab358f7b97204829b0b807c040e5399b2caa9e21"
+    },
+    "web_controller.cpp": {
+      "bytes": 30206,
+      "sha256": "c61a86d1e65a3a4064ab29f4012848a6a488c50d356b11017a672797cdff108f"
+    },
+    "web_controller.h": {
+      "bytes": 4276,
+      "sha256": "b647ed168cfdf24046fcab436f8313d3ddc41f4a21d8f81cf9e373a8511476f5"
+    },
+    "web_login.h": {
+      "bytes": 3829,
+      "sha256": "297bf6c9de296eb3037638252683a80c6be7f5ed2bbc5a659726556650d56c6b"
+    },
+    "web_logo.h": {
+      "bytes": 859616,
+      "sha256": "35b4ef5e32384cd886c5ba4773095429b1d13971281e68c4239510a076ba78f9"
+    },
+    "web_request.h": {
+      "bytes": 7264,
+      "sha256": "097767bf8582774e71ebe4488ccd20d4c3f80de8af8ae658246ad4e3a55c3791"
+    },
+    "web_transport.h": {
+      "bytes": 1954,
+      "sha256": "ba239b3041b996e1d1a35e76f31a17d92ec85ba5718557a40692bbf7f0aba84f"
+    },
+    "web_ui.h": {
+      "bytes": 200780,
+      "sha256": "52e69731b91f99a0e6d26550e44c19f968af1393d02ee1f33fc57b89218be575"
+    },
+    "wifi_settings.cpp": {
+      "bytes": 2203,
+      "sha256": "65a74d1b1c889b32ecfba363e361779ae9e46c8328034bd069531d7f07b99de5"
+    },
+    "wifi_settings.h": {
+      "bytes": 540,
+      "sha256": "c7e14bb862cd1838fb6fca832650d44d9f10406303782d8f035465a063658119"
+    }
+  },
+  "sourceOrigin": "D:\\GPT-Projects\\DMX 512 SM18522PH-SDCARD",
+  "privateDeviceDataIncluded": false,
+  "factoryDefaultAccessSettingsPreservedInSource": true,
+  "spiFilesIncluded": false,
+  "spiDmxSyncUpdateIncluded": false,
+  "physicalFlashPerformed": false
+}

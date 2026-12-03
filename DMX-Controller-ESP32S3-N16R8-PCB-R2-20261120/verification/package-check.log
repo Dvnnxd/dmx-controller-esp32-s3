@@ -1,0 +1,16 @@
+esptool.py v4.11.0
+File size: 1550816 (bytes)
+Image version: 1
+Entry point: 40377e44
+5 segments
+
+Segment 1: len 0x99c04 load 0x3c0d0020 file_offs 0x00000018 [DROM]
+Segment 2: len 0x063ec load 0x3fc95d50 file_offs 0x00099c24 [BYTE_ACCESSIBLE,MEM_INTERNAL,DRAM]
+Segment 3: len 0xc3218 load 0x42000020 file_offs 0x000a0018 [IROM]
+Segment 4: len 0x05a24 load 0x3fc9c13c file_offs 0x00163238 [BYTE_ACCESSIBLE,MEM_INTERNAL,DRAM]
+Segment 5: len 0x11d50 load 0x40374000 file_offs 0x00168c64 [MEM_INTERNAL,IRAM]
+Checksum: e6 (valid)
+Validation Hash: 639d9a01b913087c6501654413ac612792422147a3a5f43bc6eee36f12725fc0 (valid)
+
+COM1 Communications Port (COM1)
+PASS: package hashes and firmware image; no device accessed or flashed.

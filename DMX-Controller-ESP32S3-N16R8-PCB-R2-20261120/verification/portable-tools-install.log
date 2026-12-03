@@ -1,0 +1,51 @@
+Collecting esptool==4.11.0
+  Downloading esptool-4.11.0.tar.gz (471 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting bitstring!=4.2.0,>=3.1.6 (from esptool==4.11.0)
+  Downloading bitstring-5.0.0-py3-none-any.whl.metadata (7.0 kB)
+Collecting cryptography>=2.1.4 (from esptool==4.11.0)
+  Using cached cryptography-50.0.2-cp311-abi3-win_amd64.whl.metadata (4.4 kB)
+Collecting ecdsa>=0.16.0 (from esptool==4.11.0)
+  Using cached ecdsa-0.19.2-py2.py3-none-any.whl.metadata (29 kB)
+Collecting pyserial>=3.3 (from esptool==4.11.0)
+  Using cached pyserial-3.5-py2.py3-none-any.whl.metadata (1.6 kB)
+Collecting reedsolo<1.8,>=1.5.3 (from esptool==4.11.0)
+  Using cached reedsolo-1.7.0-py3-none-any.whl.metadata (23 kB)
+Collecting PyYAML>=5.1 (from esptool==4.11.0)
+  Downloading pyyaml-6.0.3-cp311-cp311-win_amd64.whl.metadata (2.4 kB)
+Collecting intelhex (from esptool==4.11.0)
+  Using cached intelhex-2.3.0-py2.py3-none-any.whl.metadata (2.7 kB)
+Collecting tibs<3.0,>=2.0.2 (from bitstring!=4.2.0,>=3.1.6->esptool==4.11.0)
+  Downloading tibs-2.0.2-cp311-abi3-win_amd64.whl.metadata (11 kB)
+Collecting cffi>=2.0.0 (from cryptography>=2.1.4->esptool==4.11.0)
+  Using cached cffi-2.1.1-cp311-cp311-win_amd64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=2.1.4->esptool==4.11.0)
+  Using cached pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting six>=1.9.0 (from ecdsa>=0.16.0->esptool==4.11.0)
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Using cached reedsolo-1.7.0-py3-none-any.whl (32 kB)
+Downloading bitstring-5.0.0-py3-none-any.whl (72 kB)
+Downloading tibs-2.0.2-cp311-abi3-win_amd64.whl (874 kB)
+   ---------------------------------------- 874.2/874.2 kB 19.7 MB/s  0:00:00
+Using cached cryptography-50.0.2-cp311-abi3-win_amd64.whl (3.8 MB)
+Using cached cffi-2.1.1-cp311-cp311-win_amd64.whl (185 kB)
+Using cached ecdsa-0.19.2-py2.py3-none-any.whl (150 kB)
+Using cached pyserial-3.5-py2.py3-none-any.whl (90 kB)
+Downloading pyyaml-6.0.3-cp311-cp311-win_amd64.whl (158 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached intelhex-2.3.0-py2.py3-none-any.whl (50 kB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Building wheels for collected packages: esptool
+  Building wheel for esptool (pyproject.toml): started
+  Building wheel for esptool (pyproject.toml): finished with status 'done'
+  Created wheel for esptool: filename=esptool-4.11.0-py3-none-any.whl size=597387 sha256=de697f50deeff2c7523af878a18cc7ffba11716ec08259eea4db0d7903c8e7e1
+  Stored in directory: c:\users\administrator\appdata\local\pip\cache\wheels\ab\b3\d5\8f0425591622250afc4d29842d6dfe7dd7fa5e9c6f89bfee8c
+Successfully built esptool
+Installing collected packages: reedsolo, pyserial, intelhex, tibs, six, PyYAML, pycparser, ecdsa, cffi, bitstring, cryptography, esptool
+
+Successfully installed PyYAML-6.0.3 bitstring-5.0.0 cffi-2.1.1 cryptography-50.0.2 ecdsa-0.19.2 esptool-4.11.0 intelhex-2.3.0 pycparser-3.12 pyserial-3.5 reedsolo-1.7.0 six-1.17.0 tibs-2.0.2

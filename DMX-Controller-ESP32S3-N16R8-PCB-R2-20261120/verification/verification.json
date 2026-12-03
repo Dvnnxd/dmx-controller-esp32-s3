@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "physicalDeviceAccessed": false,
+  "sourceFilesExact": 78,
+  "simulatedUploadGuards": [
+    {
+      "mode": "update",
+      "mismatch": false,
+      "wrongSize": false,
+      "shortBackup": false,
+      "cancel": false,
+      "passed": true
+    },
+    {
+      "mode": "install",
+      "mismatch": false,
+      "wrongSize": false,
+      "shortBackup": false,
+      "cancel": false,
+      "passed": true
+    },
+    {
+      "mode": "backup",
+      "mismatch": false,
+      "wrongSize": false,
+      "shortBackup": false,
+      "cancel": false,
+      "passed": true
+    },
+    {
+      "mode": "update",
+      "mismatch": true,
+      "wrongSize": false,
+      "shortBackup": false,
+      "cancel": false,
+      "passed": true
+    },
+    {
+      "mode": "update",
+      "mismatch": false,
+      "wrongSize": true,
+      "shortBackup": false,
+      "cancel": false,
+      "passed": true
+    },
+    {
+      "mode": "update",
+      "mismatch": false,
+      "wrongSize": false,
+      "shortBackup": true,
+      "cancel": false,
+      "passed": true
+    },
+    {
+      "mode": "install",
+      "mismatch": false,
+      "wrongSize": false,
+      "shortBackup": false,
+      "cancel": true,
+      "passed": true
+    }
+  ],
+  "partitions": [
+    {
+      "name": "nvs",
+      "offset": "0x9000",
+      "bytes": 20480
+    },
+    {
+      "name": "phy_init",
+      "offset": "0xe000",
+      "bytes": 4096
+    },
+    {
+      "name": "factory",
+      "offset": "0x10000",
+      "bytes": 3145728
+    },
+    {
+      "name": "littlefs",
+      "offset": "0x310000",
+      "bytes": 983040
+    }
+  ],
+  "portableRuntimeSelfCheck": "verification/package-check.log"
+}

@@ -1,0 +1,20 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x4bc
+load:0x403c9700,len:0xbd8
+load:0x403cc700,len:0x2a0c
+entry 0x403c98d0
+E (291) esp_core_dump_flash: No core dump partition found!
+E (291) esp_core_dump_flash: No core dump partition found!
+E (1657) esp_littlefs: ./components/esp_littlefs/src/littlefs/lfs.c:1367:error: Corrupted dir pair at {0x0, 0x1}
+
+E (1658) esp_littlefs: mount failed,  (-84)
+E (1660) esp_littlefs: Failed to initialize LittleFS
+[  1956][E][LittleFS.cpp:98] begin(): Mounting LittleFS failed! Error: -1
+[  2475][E][sd_diskio.cpp:806] sdcard_mount(): f_mount failed: (3) The physical drive cannot work
+[  2984][E][sd_diskio.cpp:126] sdSelectCard(): Select Failed
+[  2989][E][Preferences.cpp:50] begin(): nvs_open failed: NOT_FOUND
+[  3709][E][Preferences.cpp:50] begin(): nvs_open failed: NOT_FOUND
