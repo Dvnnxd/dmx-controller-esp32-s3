@@ -11,6 +11,27 @@
 #include "sd_scene_store.h"
 #include <esp_system.h>
 #include "diagnostics_runtime.h"
+#include "pcb_pinout.h"
+
+#if !defined(CONFIG_IDF_TARGET_ESP32S3)
+#error "Sketch ini memerlukan ESP32-S3."
+#endif
+
+// PCB R2: GPIO ESP32-S3 sesuai tabel sambungan perangkat.
+static_assert(PcbPins::DMX1_TX == 38 && PcbPins::DMX1_ENABLE == 39 &&
+              PcbPins::DMX2_TX == 40 && PcbPins::DMX2_ENABLE == 42,
+              "Periksa pin MAX485 DMX1/DMX2 PCB R2.");
+static_assert(PcbPins::LAN_MOSI == 11 && PcbPins::LAN_MISO == 13 &&
+              PcbPins::LAN_SCK == 12 && PcbPins::LAN_CS == 10 &&
+              PcbPins::LAN_RESET == 14 && PcbPins::LAN_INTERRUPT == 9,
+              "Periksa pin W5500 PCB R2.");
+static_assert(PcbPins::SD_MOSI == 17 && PcbPins::SD_MISO == 16 &&
+              PcbPins::SD_SCK == 18 && PcbPins::SD_CS == 15,
+              "Periksa pin microSD PCB R2.");
+static_assert(PcbPins::SIG4 == 4 && PcbPins::SIG3 == 5 &&
+              PcbPins::SIG2 == 6 && PcbPins::SIG1 == 7 &&
+              PcbPins::OLED_SDA == 1 && PcbPins::OLED_SCL == 2,
+              "Periksa pin 74HCT245 dan OLED PCB R2.");
 
 DmxController dmx;
 TestModes tests(dmx);
@@ -84,8 +105,11 @@ void setup() {
   Serial.printf("Flash bytes  : %lu\nPSRAM bytes  : %lu\n",
                 static_cast<unsigned long>(ESP.getFlashChipSize()),
                 static_cast<unsigned long>(ESP.getPsramSize()));
-  Serial.println("W5500 SPI    : MOSI11 MISO13 SCK12 CS10 RST14 (FSPI)");
-  Serial.println("microSD SPI  : MOSI17 MISO16 SCK18 CS15 (HSPI)");
+  Serial.printf("W5500 SPI    : MOSI%d MISO%d SCK%d CS%d RST%d (FSPI)\n",
+                PcbPins::LAN_MOSI, PcbPins::LAN_MISO, PcbPins::LAN_SCK,
+                PcbPins::LAN_CS, PcbPins::LAN_RESET);
+  Serial.printf("microSD SPI  : MOSI%d MISO%d SCK%d CS%d (HSPI)\n",
+                PcbPins::SD_MOSI, PcbPins::SD_MISO, PcbPins::SD_SCK, PcbPins::SD_CS);
   Serial.printf("DMX TX Pin   : %d\nDMX Enable   : %d\n", DMX_TX_PIN, DMX_ENABLE_PIN);
   Serial.printf("DMX2 TX Pin  : %d\nDMX2 Enable  : %d\n", DMX2_TX_PIN, DMX2_ENABLE_PIN);
   Serial.println("Output mode  : DMX1 Universe 0 / DMX2 Universe 1 (independent)");
